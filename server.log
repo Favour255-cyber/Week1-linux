@@ -1,0 +1,5 @@
+INFO: Server started
+WARN: High memory
+ERROR: Database connection faile
+INFO: Retrying
+ERROR: Timeout reached
