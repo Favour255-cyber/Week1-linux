@@ -1,1 +1,2 @@
 Learning DevOps week 1
+Configured ssh authenticationon WSL Ubuntu
